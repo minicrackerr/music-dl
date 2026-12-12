@@ -1,4 +1,5 @@
 output/
+.venv/
 test.py
 
 *pyc

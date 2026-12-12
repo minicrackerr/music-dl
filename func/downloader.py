@@ -1,6 +1,5 @@
 import yt_dlp
 import deezer
-from ytmusicapi import YTMusic
 
 from config import print_log, OUTPUT_FOLDER,illegal_characters
 
@@ -20,9 +19,9 @@ class Downloader():
         """
         Takes a deezer.Track object, the track_path and a song_id and downloads it from YouTube.
         Returns:
-            if found/not found (dict): return {"state": True/False, "deezer_track": track}
+            if found/not found (dict): return {"state": True/False, "track": track}
                 - state (bool):
-                - deezer_track (deezer.Track):
+                - track (deezer.Track):
         """
 
         settings = Downloader.DL_SETTINGS
@@ -34,6 +33,6 @@ class Downloader():
 
         try:
             downloader.download(f"https://www.youtube.com/watch?v={song_id}")
-            return {"state": True, "deezer_track": track}
+            return {"state": True, "track": track}
         except yt_dlp.utils.DownloadError as e:
-            return {"state": False,"deezer_track": track}
+            return {"state": False,"track": track}
