@@ -1,11 +1,11 @@
-import os
+from typing import Any
 import deezer
 from func.search import Search
 from func.initiation import Initiation
 from config import print_log, OUTPUT_FOLDER,illegal_characters
 
 def failiure_list(dl_result):        
-    failiure_list = {}
+    failiure_list: dict[deezer.Track] = {}
     if not dl_result["state"]:
         failiure_list[f"{dl_result['track'].artist.name} - {dl_result['track'].title}"] = dl_result['track']
     #write to file

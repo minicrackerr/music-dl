@@ -2,7 +2,6 @@ import deezer
 from mutagen.easyid3 import EasyID3
 from mutagen.id3 import ID3, APIC
 import requests
-from config import OUTPUT_FOLDER,illegal_characters
 
 
 class Embedder():

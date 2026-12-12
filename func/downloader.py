@@ -1,7 +1,6 @@
 import yt_dlp
 import deezer
-
-from config import print_log, OUTPUT_FOLDER,illegal_characters
+from config import OUTPUT_FOLDER
 
 
 class Downloader():

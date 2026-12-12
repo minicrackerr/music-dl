@@ -2,8 +2,6 @@ from typing_extensions import Dict
 import deezer
 from ytmusicapi import YTMusic
 
-from config import print_log, OUTPUT_FOLDER
-
 class Fetcher():
     
     @staticmethod
