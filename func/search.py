@@ -1,5 +1,5 @@
 import deezer
-from config import MAX_SEARCH_RESULTS as MSR
+from func.config import MAX_SEARCH_RESULTS as MSR
 
 
 

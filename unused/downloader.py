@@ -4,7 +4,7 @@ import yt_dlp
 import deezer
 from ytmusicapi import YTMusic
 
-from config import print_log, illegal_characters, OUTPUT_FOLDER
+from func.config import print_log, illegal_characters, OUTPUT_FOLDER
 from func.embed import Embedder
 
 

@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: rgb(173, 216, 230);
+}
+
+h1 {
+    margin-top: 40px;
+    text-align: center;
+    font-family: Calibri;
+    font-size: 60px;
+    font-style: italic;
+    color: rgb(173, 20, 230);
+}
+
+#searchbar {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: rgb(173, 216, 230);
+    display: flex;
+    padding: 20px 0px;
+}
+
+#searchbar input {
+    width: 800px;
+    margin: 0 auto;
+    border: 2px black solid;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 25px;
+    color: rgb(173, 20, 230);
+}
+
+/*               */
+/* DEEZER CARDS */
+/*               */
+
+#deezer-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.deezer-card {
+    display: flex;
+    justify-content: space-between;
+    border: 2px black solid;
+    border-radius: 15px;
+    width: 650px;
+    margin: 10px 60px;
+    padding: 10px;
+}
+
+.deezer-card .album_cover {
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 100px 5px rgb(101, 189, 218);
+}
+
+.deezer-card div {
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.deezer-card h2 {
+    font-size: 30px;
+}
+
+.deezer-card p {
+    font-size: 15px;
+}
+
+.deezer-card audio {
+    margin-top: 20px;
+    width: 310px;
+    border: 2px solid rgb(173, 20, 230);
+    border-radius: 15px;
+}
+
+.deezer-card .download_icon {
+    width: 100px;
+    height: 100px;
+}
+
+.deezer-card button {
+    background: transparent;
+    border: none;
+    margin: auto 0;
+}
+
+.deezer-card form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.deezer-card audio::-webkit-media-controls-panel {
+    /* https://chromium.googlesource.com/chromium/blink/+/72fef91ac1ef679207f51def8133b336a6f6588f/Source/core/css/mediaControls.css?autodive=0%2F%2F%2F */
+    background-color: rgb(173, 216, 230);
+}

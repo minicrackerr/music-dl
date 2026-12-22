@@ -1,6 +1,6 @@
 import yt_dlp
 import deezer
-from config import OUTPUT_FOLDER
+from func.config import OUTPUT_FOLDER, print_log
 
 
 class Downloader():
@@ -32,6 +32,8 @@ class Downloader():
 
         try:
             downloader.download(f"https://www.youtube.com/watch?v={song_id}")
+            print_log("dl_success", track.title)
             return {"state": True, "track": track}
         except yt_dlp.utils.DownloadError as e:
+            print_log("dl_failed", f"{e}  ---  {track.title}")
             return {"state": False,"track": track}

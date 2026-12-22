@@ -1,8 +1,7 @@
-from typing import Any
+from deezer.resources.track import Track
 import deezer
 from func.search import Search
 from func.initiation import Initiation
-from config import print_log, OUTPUT_FOLDER,illegal_characters
 
 def failiure_list(dl_result):        
     failiure_list: dict[deezer.Track] = {}
@@ -21,12 +20,12 @@ while True:
     if modus == 0: break
 
     while True:
-        userInput = input("What do you want to search for | ")
+        userInput: str = input("What do you want to search for | ")
         if not userInput == "": break
     print("---------------------------------------------------------------")
 
     search = Search(modus=modus, request=userInput)
-    deezer_result = search.choice(result=search.search())
+    deezer_result: Track = search.choice(result=search.search())
     
     dl_result: dict[bool, deezer.Track]    
     match modus:

@@ -3,7 +3,7 @@ import deezer
 from func.downloader import Downloader
 from func.fetcher import Fetcher
 from func.embedder import Embedder
-from config import print_log, OUTPUT_FOLDER,illegal_characters
+from func.config import print_log, OUTPUT_FOLDER,illegal_characters
 
 class Initiation():
 

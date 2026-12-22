@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <title>Music DL</title>
+    <link rel="icon" href="{{ url_for('static', filename='download_icon.png') }}">
+</head>
+<body>
+    <h1>Music DL</h3>
+    <form action="/download" id="searchbar"> <!-- placement  -->
+        <input type="text" name="searchbar" id="searchbar"> <!-- border-elememt  -->
+    </form>
+    <br>
+    
+    <div id="deezer-cards">
+        {% for index in range(0, 10)%}
+        {% set track = result[index] %}
+        <div class="deezer-card">
+            <img src="{{ track.album.cover_medium }}" alt="album cover" class="album_cover">
+            <div>                
+                <h2>{{ track.title[:20] }}</h3>
+                <p>{{ track.album.artist.name[:60] }} - {{ track.album.title[:60] }}</p>
+                <audio controls><source src="{{ track.preview }}" type="audio/mpeg"></audio>
+            </div>
+            <form action="/download/{{ track.id }}" method="GET"> 
+                <button type="submit" id="download_button"> <!-- onclick='fetch("/download/{{ track.id }}", { method: "POST" })' -->
+                    <img src="{{ url_for('static', filename='download_icon.png') }}" alt="download button" class="download_icon">
+                </button>
+            </form>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>
+

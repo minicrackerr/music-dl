@@ -6,7 +6,7 @@ import requests
 from ytmusicapi import YTMusic
 import time
 
-from config import print_log, illegal_characters
+from func.config import print_log, illegal_characters
 
 class Downloader():
     def __init__(self,track:deezer.Track,settings: dict):

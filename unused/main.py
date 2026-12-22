@@ -3,7 +3,7 @@
 
 from func.search import Search
 from yt import Downloader
-from config import print_log,illegal_characters, OUTPUT_FOLDER
+from func.config import print_log,illegal_characters, OUTPUT_FOLDER
 
 import deezer
 import os
