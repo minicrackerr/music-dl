@@ -22,7 +22,7 @@ class App:
             return "Gib einen Song in die suchleiste ein"
 
     @app.route("/download", methods=["GET"])
-    def grr():
+    def searchbar():
         search_result = client.search(str(flask.request.args.get("searchbar")))
         return flask.render_template("index.html", result=search_result)
 
